@@ -1,0 +1,275 @@
+<html class="scroll-smooth" lang="id">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Ucapan Hari Girlfriend untuk Nurmahdeani
+  </title>
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&amp;display=swap" rel="stylesheet"/>
+  <style>
+   body {
+      font-family: 'Quicksand', sans-serif;
+      background-color: #fff7f8;
+      min-height: 100vh;
+    }
+    /* Fade animation for slides */
+    .fade-enter {
+      opacity: 0;
+      transform: scale(0.95);
+    }
+    .fade-enter-active {
+      opacity: 1;
+      transform: scale(1);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    .fade-exit {
+      opacity: 1;
+      transform: scale(1);
+    }
+    .fade-exit-active {
+      opacity: 0;
+      transform: scale(0.95);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+  </style>
+ </head>
+ <body class="flex items-center justify-center min-h-screen p-4 bg-gradient-to-br from-pink-50 via-pink-100 to-pink-50">
+  <!-- LOGIN PAGE -->
+  <main class="w-full max-w-md bg-white rounded-3xl shadow-lg p-8 flex flex-col items-center space-y-6" id="login-page">
+   <img alt="Ilustrasi hati berwarna pink cerah dengan latar belakang putih, gaya minimalis dan lucu" class="mb-2" height="120" loading="lazy" src="https://storage.googleapis.com/a1aa/image/87707f5e-0d49-4e27-5209-706f49a98464.jpg" width="120"/>
+   <h1 class="text-3xl font-bold text-pink-600 select-none">
+    Selamat Datang!
+   </h1>
+   <p class="text-pink-400 text-center text-sm max-w-xs select-none">
+    Masuk dulu ya, biar bisa lihat ucapan spesial untuk Nurmahdeani 💖
+   </p>
+   <form class="w-full flex flex-col space-y-5" id="login-form">
+    <label class="relative block">
+     <span class="text-pink-600 font-semibold mb-1 block select-none">
+      Username
+     </span>
+     <input autocomplete="off" class="w-full rounded-xl border border-pink-300 focus:border-pink-500 focus:ring-2 focus:ring-pink-300 px-4 py-3 text-pink-700 placeholder-pink-300 transition" id="username" name="username" placeholder="Masukkan username" required="" type="text"/>
+    </label>
+    <label class="relative block">
+     <span class="text-pink-600 font-semibold mb-1 block select-none">
+      Password
+     </span>
+     <input autocomplete="off" class="w-full rounded-xl border border-pink-300 focus:border-pink-500 focus:ring-2 focus:ring-pink-300 px-4 py-3 text-pink-700 placeholder-pink-300 transition" id="password" name="password" placeholder="Masukkan password" required="" type="password"/>
+    </label>
+    <button class="mt-2 w-full bg-pink-500 hover:bg-pink-600 active:bg-pink-700 text-white font-semibold rounded-xl py-3 shadow-md transition" type="submit">
+     Login
+     <i class="fas fa-sign-in-alt ml-2">
+     </i>
+    </button>
+   </form>
+  </main>
+  <!-- SLIDES PAGE -->
+  <section class="hidden w-full max-w-xl bg-white rounded-3xl shadow-xl p-8 flex flex-col items-center text-center select-none" id="slides-page">
+   <div aria-atomic="true" aria-live="polite" class="relative w-full min-h-[280px] flex items-center justify-center rounded-2xl p-8 text-xl font-semibold text-pink-900 drop-shadow-lg" id="slide-container">
+    <!-- Slide content inserted by JS -->
+   </div>
+   <button aria-label="Lanjut ke ucapan berikutnya" class="mt-8 bg-pink-500 hover:bg-pink-600 active:bg-pink-700 text-white font-bold rounded-full px-10 py-3 shadow-lg transition flex items-center justify-center gap-3" id="next-btn">
+    Next
+    <i class="fas fa-arrow-right">
+    </i>
+   </button>
+  </section>
+  <script>
+   (() => {
+      const loginPage = document.getElementById('login-page');
+      const slidesPage = document.getElementById('slides-page');
+      const loginForm = document.getElementById('login-form');
+      const slideContainer = document.getElementById('slide-container');
+      const nextBtn = document.getElementById('next-btn');
+
+      // 10 slides with pastel backgrounds and sweet messages
+      const slides = [
+        {
+          text: "Hai Nurmahdeani, kamu itu seperti pelangi di hari yang mendung 🌈💕",
+          bg: "#FDE2E4",
+          emoji: "🌈",
+          icon: "fas fa-heart",
+          alt: "Ilustrasi pelangi lembut dengan warna pastel pink dan ungu, latar belakang cerah"
+        },
+        {
+          text: "Setiap detik bersamamu, hatiku berdetak lebih manis 💓",
+          bg: "#FFF1E6",
+          emoji: "💓",
+          icon: "fas fa-heart",
+          alt: "Ilustrasi hati berdenyut dengan warna pastel oranye dan kuning, latar belakang lembut"
+        },
+        {
+          text: "Nurmahdeani, kamu adalah bunga terindah di taman hatiku 🌸",
+          bg: "#E2F0CB",
+          emoji: "🌸",
+          icon: "fas fa-seedling",
+          alt: "Ilustrasi bunga sakura pastel pink dengan latar belakang hijau muda lembut"
+        },
+        {
+          text: "Kalau kamu bintang, aku rela jadi langit malammu ✨",
+          bg: "#C9DEF5",
+          emoji: "✨",
+          icon: "fas fa-star",
+          alt: "Ilustrasi bintang berkilauan warna pastel biru muda dan putih"
+        },
+        {
+          text: "Kamu bikin aku senyum-senyum sendiri, lucu ya? 😄💕",
+          bg: "#F9E2AE",
+          emoji: "😄",
+          icon: "fas fa-smile",
+          alt: "Ilustrasi wajah tersenyum ceria dengan warna pastel kuning lembut"
+        },
+        {
+          text: "Nurmahdeani, kamu adalah alasan aku bangun pagi dengan semangat ☀️",
+          bg: "#FFDDD2",
+          emoji: "☀️",
+          icon: "fas fa-sun",
+          alt: "Ilustrasi matahari cerah warna pastel oranye dan merah muda"
+        },
+        {
+          text: "Cintaku padamu seperti kopi pagi, hangat dan bikin nagih ☕️❤️",
+          bg: "#D0ECEA",
+          emoji: "☕️",
+          icon: "fas fa-coffee",
+          alt: "Ilustrasi cangkir kopi dengan uap berbentuk hati warna pastel hijau toska"
+        },
+        {
+          text: "Kamu itu paket lengkap: manis, lucu, dan selalu bikin kangen 😘",
+          bg: "#F6D6AD",
+          emoji: "😘",
+          icon: "fas fa-gift",
+          alt: "Ilustrasi kotak hadiah dengan pita warna pastel coklat muda dan krem"
+        },
+        {
+          text: "Nurmahdeani, kamu bikin dunia ini terasa lebih berwarna 🎨💖",
+          bg: "#E8DFF5",
+          emoji: "🎨",
+          icon: "fas fa-palette",
+          alt: "Ilustrasi palet cat warna pastel ungu dan pink"
+        },
+        {
+          text: "Terima kasih sudah jadi pacar terbaik, aku sayang kamu banget! 💝",
+          bg: "#FCE1E4",
+          emoji: "💝",
+          icon: "fas fa-heart",
+          alt: "Ilustrasi hati berwarna merah muda pastel dengan kilauan dan efek lembut"
+        }
+      ];
+
+      let currentSlide = 0;
+
+      function createSlideElement(slide) {
+        // Clear container
+        slideContainer.innerHTML = '';
+
+        // Container for content with fade animation
+        const slideContent = document.createElement('div');
+        slideContent.classList.add('fade-enter');
+        slideContent.style.backgroundColor = slide.bg;
+        slideContent.style.borderRadius = '1rem';
+        slideContent.style.padding = '2rem';
+        slideContent.style.minHeight = '180px';
+        slideContent.style.display = 'flex';
+        slideContent.style.flexDirection = 'column';
+        slideContent.style.justifyContent = 'center';
+        slideContent.style.alignItems = 'center';
+        slideContent.style.color = '#5B2C6F';
+        slideContent.style.fontWeight = '700';
+        slideContent.style.fontSize = '1.25rem';
+        slideContent.style.lineHeight = '1.5';
+        slideContent.style.position = 'relative';
+        slideContent.style.textShadow = '0 0 6px rgba(255 255 255 / 0.7)';
+
+        // Emoji top-left
+        const emojiTopLeft = document.createElement('div');
+        emojiTopLeft.textContent = slide.emoji;
+        emojiTopLeft.setAttribute('aria-hidden', 'true');
+        emojiTopLeft.style.position = 'absolute';
+        emojiTopLeft.style.top = '1rem';
+        emojiTopLeft.style.left = '1rem';
+        emojiTopLeft.style.fontSize = '2.5rem';
+        emojiTopLeft.style.userSelect = 'none';
+        slideContent.appendChild(emojiTopLeft);
+
+        // Icon bottom-right with subtle sparkle effect
+        const iconBottomRight = document.createElement('i');
+        iconBottomRight.className = slide.icon;
+        iconBottomRight.setAttribute('aria-hidden', 'true');
+        iconBottomRight.style.position = 'absolute';
+        iconBottomRight.style.bottom = '1rem';
+        iconBottomRight.style.right = '1rem';
+        iconBottomRight.style.fontSize = '2.5rem';
+        iconBottomRight.style.color = '#D946EF';
+        iconBottomRight.style.filter = 'drop-shadow(0 0 2px #F9A8D4)';
+        iconBottomRight.style.userSelect = 'none';
+        slideContent.appendChild(iconBottomRight);
+
+        // Text content
+        const textP = document.createElement('p');
+        textP.textContent = slide.text;
+        textP.setAttribute('aria-label', slide.text);
+        textP.style.maxWidth = '90%';
+        textP.style.margin = '0 auto';
+        slideContent.appendChild(textP);
+
+        slideContainer.appendChild(slideContent);
+
+        // Animate fade in
+        requestAnimationFrame(() => {
+          slideContent.classList.add('fade-enter-active');
+          slideContent.classList.remove('fade-enter');
+        });
+      }
+
+      function showSlide(index) {
+        if (index >= slides.length) {
+          currentSlide = 0;
+        } else if (index < 0) {
+          currentSlide = slides.length - 1;
+        } else {
+          currentSlide = index;
+        }
+        createSlideElement(slides[currentSlide]);
+      }
+
+      loginForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        // Dummy login, no validation needed
+        loginPage.classList.add('hidden');
+        slidesPage.classList.remove('hidden');
+        showSlide(0);
+        nextBtn.focus();
+      });
+
+      nextBtn.addEventListener('click', () => {
+        showSlide(currentSlide + 1);
+      });
+
+      // Keyboard accessibility: Enter on Next button triggers next slide
+      nextBtn.addEventListener('keyup', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          showSlide(currentSlide + 1);
+        }
+      });
+
+      // Responsive font size adjustment for slide text
+      function adjustFontSize() {
+        const width = window.innerWidth;
+        if (width < 400) {
+          slideContainer.style.fontSize = '1rem';
+        } else if (width < 640) {
+          slideContainer.style.fontSize = '1.125rem';
+        } else {
+          slideContainer.style.fontSize = '1.25rem';
+        }
+      }
+      window.addEventListener('resize', adjustFontSize);
+      adjustFontSize();
+    })();
+  </script>
+ </body>
+</html>
